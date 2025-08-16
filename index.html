@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सेंट चेयर्स वेल - गणतंत्र दिवस लकी ड्रॉ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #0d2c54;
+            --secondary-gold: #ffc107;
+            --background-light: #f8f9fa;
+            --text-dark: #212529;
+            --text-light: #ffffff;
+            --mismatch-color: #dc3545;
+            --match-color: #28a745;
+            --share-color: #25D366;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+        html, body { margin: 0; padding: 0; overflow-x: hidden; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #e9ecef;
+            color: var(--text-dark);
+        }
+
+        .page-container {
+            width: 100%;
+            max-width: 700px;
+            margin: 2rem auto;
+            background: var(--background-light);
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .coaching-image { width: 100%; height: auto; display: block; }
+        .content-wrapper { padding: 2rem clamp(1rem, 5vw, 2.5rem); display: flex; flex-direction: column; gap: 2.5rem; text-align: center; }
+        header { border-bottom: 2px solid #dee2e6; padding-bottom: 1rem; }
+        
+        .coaching-name {
+            font-weight: 700;
+            font-size: 2rem;
+            color: var(--primary-blue);
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        .coaching-name:hover { color: #007bff; }
+
+        .scheme-title { font-family: 'Teko', sans-serif; font-size: 3rem; letter-spacing: 1px; line-height: 1.1; margin-top: 0.5rem; }
+        
+        section h3 { font-family: 'Teko', sans-serif; font-size: 2.2rem; color: var(--primary-blue); margin-bottom: 1rem; text-align: left; border-bottom: 2px solid var(--secondary-gold); padding-bottom: 0.5rem; }
+        .info-text, .faq-item p { font-size: 1rem; line-height: 1.7; color: #495057; text-align: left; }
+        
+        .director-message blockquote {
+            border-left: 5px solid var(--secondary-gold);
+            padding-left: 1.5rem;
+            margin: 0;
+            font-style: italic;
+            color: #6c757d;
+        }
+        .director-message .director-name {
+            text-align: right;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+
+        .faq-item { margin-bottom: 1.5rem; }
+        .faq-item h4 { font-size: 1.1rem; text-align: left; margin: 0 0 0.5rem 0; color: var(--text-dark); font-weight: 700;}
+
+        .screen { background: #e9ecef; border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem; }
+        .label { font-size: 1rem; font-weight: 600; color: #6c757d; }
+        .number-display { display: flex; justify-content: center; gap: 0.5rem; }
+
+        .digit {
+            font-family: 'Teko', sans-serif;
+            background-color: var(--text-dark);
+            color: var(--text-light);
+            width: 100%;
+            aspect-ratio: 1 / 1.3;
+            max-width: 60px;
+            font-size: clamp(2.5rem, 10vw, 3.5rem);
+            border-radius: 8px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.5s ease;
+            box-shadow: inset 0 -3px 0 rgba(0,0,0,0.3);
+        }
+        
+        .digit.mismatch { background-color: var(--mismatch-color); }
+        .digit.match { background-color: var(--match-color); }
+
+        #result-message { min-height: 24px; font-size: 1.1rem; color: var(--primary-blue); font-weight: 600; }
+
+        .action-button {
+            width: 100%; padding: 1rem; border-radius: 12px; border: none; background: linear-gradient(45deg, #0d6efd, #00c6ff);
+            box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3); color: white; font-size: 1.3rem; font-weight: 700;
+            cursor: pointer; transition: all 0.2s ease-out;
+        }
+        .action-button:disabled { filter: grayscale(0.8); cursor: not-allowed; background: #6c757d; box-shadow: none; }
+        .share-button { background: var(--share-color); box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3); }
+        
+        .ad-placeholder {
+            margin-top: 1rem; padding: 1rem; border-radius: 10px; border: 1px dashed #ced4da;
+            color: #6c757d; font-size: 0.8rem; display: flex; justify-content: center; align-items: center; min-height: 80px;
+        }
+        
+        .site-footer { text-align: center; padding: 2rem; background-color: #212529; color: #6c757d; }
+        .disclaimer { font-size: 12px; line-height: 1.5; max-width: 600px; margin: 0 auto; }
+
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <img class="coaching-image" src="https://images.pexels.com/photos/207691/pexels-photo-207691.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="सेंट चेयर्स वेल कोचिंग संस्थान">
+
+        <main class="content-wrapper">
+            <header>
+                <h1 class="coaching-name" id="coachingNameLink">सेंट चेयर्स वेल, बरखानपुर</h1>
+                <h2 class="scheme-title">गणतंत्र दिवस लकी ड्रॉ</h2>
+            </header>
+
+            <section class="director-message">
+                <h3>निदेशक की कलम से</h3>
+                <blockquote class="info-text">
+                    "प्रिय छात्रों एवं अभिभावकों, सेंट चेयर्स वेल में हमारा सदैव यह विश्वास रहा है कि शिक्षा केवल किताबों तक सीमित नहीं है। यह अवसरों का निर्माण करने और प्रतिभा को सम्मानित करने का एक माध्यम है। इसी भावना के साथ, हम इस गणतंत्र दिवस पर अपने होनहार छात्रों के लिए यह विशेष लकी ड्रॉ प्रस्तुत कर रहे हैं। यह आपकी कड़ी मेहनत के लिए हमारी ओर से एक छोटा सा सम्मान है। शुभकामनाएँ!"
+                </blockquote>
+                <p class="director-name">- श्री अविनाश शर्मा, निदेशक</p>
+            </section>
+
+            <section class="scheme-details">
+                <h3>योजना का विवरण</h3>
+                <p class="info-text">
+                    इस गणतंत्र दिवस, हमारी कोचिंग दे रही है एक सुनहरा मौका! लकी ड्रॉ जीतें और <b>26 जनवरी</b> को आयोजित होने वाले समारोह में एक <b>"गणतंत्र गौरव सम्मान"</b> के विजेता बनें, जिसके अंतर्गत एक गोपनीय एवं आकर्षक पुरस्कार राशि प्रदान की जाएगी।
+                </p>
+            </section>
+
+            <section class="lottery-machine">
+                <h3>अपना भाग्य आजमाएं</h3>
+                <div class="screen">
+                    <div>
+                        <div class="label">ऑफिशियल जैकपॉट नंबर</div>
+                        <div class="number-display" id="fixedNumberDisplay"></div>
+                    </div>
+                    <div>
+                        <div class="label">आपका लकी नंबर</div>
+                        <div class="number-display" id="userNumberDisplay"></div>
+                    </div>
+                </div>
+                <div id="result-message" style="margin-top: 1rem;">भाग लेने के लिए नीचे बटन दबाएं</div>
+                
+                <div id="button-container" style="margin-top: 1rem;">
+                    <button class="action-button" id="generateButton" onclick="startLottery()">अपना भाग्यशाली नंबर पाएं</button>
+                    <button class="action-button share-button" id="shareButton" onclick="shareOnWhatsApp()" style="display:none;">WhatsApp पर साझा करें और पुनः प्रयास करें</button>
+                </div>
+            </section>
+            
+            <section class="faq-section">
+                <h3>प्रायः पूछे जाने वाले प्रश्न (FAQ)</h3>
+                <div class="faq-item">
+                    <h4>प्रश्न: क्या यह योजना मायावी है अथवा इसका कोई भौतिक अस्तित्व भी है?</h4>
+                    <p>उत्तर: यह योजना उतनी ही वास्तविक है, जितनी किसी छात्र के हृदय में ज्ञान की अभिलाषा। यह हमारे संस्थान की एक आधिकारिक परिकल्पना है जिसे मूर्त रूप दिया गया है।</p>
+                </div>
+                <div class="faq-item">
+                    <h4>प्रश्न: विजेता की उद्घोषणा किस काल-खंड में एवं किस विधि से संपन्न होगी?</h4>
+                    <p>उत्तर: भाग्यशाली प्रतिभागी के नाम का प्रकटीकरण 25 जनवरी के शुभ दिवस पर, हमारे संस्थान के ज्ञान-पटल (सूचना-पट्ट) पर किया जाएगा।</p>
+                </div>
+                <div class="faq-item">
+                    <h4>प्रश्न: यदि सौभाग्यवश मेरा चयन हो गया, तो पुरस्कार प्राप्ति की प्रक्रिया क्या होगी?</h4>
+                    <p>उत्तर: प्रबंधन आपसे संवाद स्थापित करेगा तथा आपको 26 जनवरी के मुख्य विजयोत्सव में ससम्मान आहूत किया जाएगा, जहाँ आपको आपका गौरव सम्मान अर्पित किया जाएगा।</p>
+                </div>
+            </section>
+
+            <div class="ad-placeholder">
+                <!-- पहला विज्ञापन (बैनर वाला) -->
+                <script type="text/javascript">
+                    atOptions = {
+                        'key' : '5bbfc92548e5c651fa5ddf12b33d06ec',
+                        'format' : 'iframe',
+                        'height' : 60,
+                        'width' : 468,
+                        'params' : {}
+                    };
+                </script>
+                <script type="text/javascript" src="//www.highperformanceformat.com/5bbfc92548e5c651fa5ddf12b33d06ec/invoke.js"></script>
+            </div>
+        </main>
+    </div>
+    
+    <footer class="site-footer">
+        <p class="disclaimer">
+            अस्वीकरण: यह वेबसाइट केवल मनोरंजन के उद्देश्य से बनाई गई है। 'सेंट चेयर्स वेल, बरखानपुर' नामक कोई भी कोचिंग संस्थान अस्तित्व में नहीं है और यहाँ प्रदर्शित चित्र एआई (AI) द्वारा निर्मित है। इस पर दी गई कोई भी जानकारी वास्तविक नहीं है। यह केवल एक मज़ाक (Prank) है।
+        </p>
+    </footer>
+
+    <script>
+        // --- जावास्क्रिप्ट में कोई बदलाव नहीं है ---
+        const fixedNumberStr = "242324";
+        const userNumberDisplay = document.getElementById('userNumberDisplay');
+        const fixedNumberDisplay = document.getElementById('fixedNumberDisplay');
+        const generateButton = document.getElementById('generateButton');
+        const shareButton = document.getElementById('shareButton');
+        const resultMessage = document.getElementById('result-message');
+        const coachingNameLink = document.getElementById('coachingNameLink');
+        const adLink = 'https://www.profitableratecpm.com/idhhwj2e?key=246e093e9557665d64c10fce985b9347';
+        const sleep = ms => new Promise(res => setTimeout(res, ms));
+
+        coachingNameLink.addEventListener('click', () => { window.open(adLink, '_blank'); });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            fixedNumberStr.split('').forEach(d => fixedNumberDisplay.innerHTML += `<div class="digit">${d}</div>`);
+            '000000'.split('').forEach(d => userNumberDisplay.innerHTML += `<div class="digit">0</div>`);
+            checkSpinStatus();
+        });
+        
+        function checkSpinStatus() {
+            if (localStorage.getItem('hasSpunOnce')) {
+                generateButton.textContent = 'आज का मौका समाप्त हुआ';
+                generateButton.disabled = true;
+                generateButton.style.display = 'none';
+                shareButton.style.display = 'block';
+            }
+        }
+        
+        async function startLottery() {
+            generateButton.disabled = true;
+            resultMessage.textContent = 'आपके नंबर जेनरेट हो रहे हैं...';
+            const userDigits = Array.from(userNumberDisplay.children);
+            userDigits.forEach(d => d.classList.remove('mismatch', 'match'));
+            const targetNumberStr = Math.random() < 0.8 ? generateNearMissNumber() : generateRandomNumber();
+            let finalMatches = 0;
+            for (let i = 0; i < userDigits.length; i++) {
+                const digitElement = userDigits[i];
+                const duration = 2000 + i * 1200; 
+                await animateDigit(digitElement, targetNumberStr[i], duration);
+                if (targetNumberStr[i] === fixedNumberStr[i]) {
+                    digitElement.classList.add('match');
+                    finalMatches++;
+                } else {
+                    digitElement.classList.add('mismatch');
+                }
+            }
+            checkResult(finalMatches);
+            localStorage.setItem('hasSpunOnce', 'true');
+            checkSpinStatus();
+        }
+
+        function shareOnWhatsApp() {
+            const shareText = "मैंने सेंट चेयर्स वेल के लकी ड्रॉ में भाग लिया! आप भी अपना भाग्य आजमाएं और जीतें शानदार इनाम!";
+            const pageUrl = window.location.href;
+            const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText + "\n" + pageUrl)}`;
+            window.open(whatsappUrl, '_blank');
+            localStorage.removeItem('hasSpunOnce');
+            shareButton.style.display = 'none';
+            generateButton.style.display = 'block';
+            generateButton.disabled = false;
+            generateButton.textContent = 'अपना भाग्यशाली नंबर पाएं';
+            resultMessage.textContent = 'साझा करने हेतु धन्यवाद! अब आप पुनः प्रयास कर सकते हैं।';
+        }
+
+        function generateNearMissNumber() {
+            let num = parseInt(fixedNumberStr); let offset = Math.floor(Math.random() * 10) - 5; if (offset === 0) offset = 1;
+            return (num + offset).toString().padStart(6, '0');
+        }
+        function generateRandomNumber() {
+            let randomNum; do { randomNum = Math.floor(100000 + Math.random() * 900000); } while (randomNum === parseInt(fixedNumberStr));
+            return randomNum.toString();
+        }
+        function animateDigit(digitElement, finalDigit, duration) {
+            return new Promise(resolve => {
+                const startTime = Date.now();
+                const interval = setInterval(() => {
+                    if (Date.now() - startTime >= duration) {
+                        clearInterval(interval); digitElement.textContent = finalDigit; resolve(); return;
+                    }
+                    digitElement.textContent = Math.floor(Math.random() * 10);
+                }, 50);
+            });
+        }
+        function checkResult(matches) {
+            if (matches === 5) resultMessage.textContent = 'अविश्वसनीय! बस एक अंक से चूक गए!';
+            else if (matches === 4) resultMessage.textContent = 'वाह! आप पुरस्कार के बहुत करीब हैं!';
+            else resultMessage.textContent = 'कोशिश करते रहें! पुरस्कार आपका इंतजार कर रहा है।';
+        }
+    </script>
+</body>
+</html>
